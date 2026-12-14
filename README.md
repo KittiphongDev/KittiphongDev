@@ -20,6 +20,8 @@ Open to **software developer internships**. Reach me at **kittiphong.somsaard@gm
 
 [![Skills](https://gitshine.com/skills?i=go,py,ts,js,java,c,cpp,cs,react,nextjs,tailwind,html,css,flutter,electron,node,express,postgres,mongodb,docker,git,github,postman,arduino&labels=1)](https://gitshine.com/widgets)
 
+[![Most used languages](https://gitshine.com/api/top-langs/?username=KittiphongDev&layout=donut&langs_count=9&hide=cmake,batchfile,dockerfile&theme=github_dark&hide_border=true)](https://github.com/KittiphongDev?tab=repositories)
+
 ### Highlights
 
 - **1st Runner-up**, National Software Contest Thailand (NSC 2024)
