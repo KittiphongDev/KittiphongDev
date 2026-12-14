@@ -1,7 +1,7 @@
 [![Banner](https://gitshine.com/banner?title=Kittiphong+Somsaard&subtitle=Developer+-+Engineer)](https://gitshine.com/widgets)
 
 Hi, I'm **Potae**, a Computer Engineering student at **Chulalongkorn University** (CEDT, Year 2) in Bangkok.
-I build full-stack web apps and the software around embedded hardware: right now I'm a part-time engineer at **NBSPACE**, writing flight-software labs and a ground-station app for an educational satellite kit.
+I build full-stack web apps and the software around embedded hardware: right now I'm a part-time engineer at **NBSPACE**
 
 Open to **software developer internships**. Reach me at **kittiphong.somsaard@gmail.com**.
 
