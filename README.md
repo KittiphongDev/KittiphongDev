@@ -9,10 +9,10 @@ Open to **software developer internships**. Reach me at **kittiphong.somsaard@gm
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**Talad**](https://github.com/KittiphongDev/Talad) | Second-hand marketplace with JWT auth, buy requests and race-safe sales, covered by integration tests and CI | Go, PostgreSQL, React, Docker |
-| [**Delcal**](https://github.com/KittiphongDev/Delcal) | Health and self-discipline PWA with AI-generated daily missions, a coach chat and an XP leaderboard | Next.js, MongoDB, Gemini API |
+| [**Talad**](https://github.com/KittiphongDev/Talad) | Second-hand marketplace with JWT auth, buy requests and race-safe sales, covered by integration tests and CI · [live demo](https://talad-bice.vercel.app) | Go, PostgreSQL, React, Docker |
+| [**Delcal**](https://github.com/KittiphongDev/Delcal) | Health and self-discipline PWA with AI-generated daily missions, a coach chat and an XP leaderboard · [live](https://delcal.vercel.app) | Next.js, MongoDB, Gemini API |
 | [**Absolute Jersey**](https://github.com/KittiphongDev/absolutejersey) | Order-tracking site used by the customers of my jersey shop ([absolutejersey.shop](https://absolutejersey.shop)) | Next.js, Google Sheets API, Vercel |
-| [**DreamStudio**](https://github.com/KittiphongDev/dream-studio) | Desktop music studio you edit by prompting; an AI assistant can drive it over MCP | Electron, React, TypeScript |
+| [**DreamStudio**](https://github.com/KittiphongDev/dream-studio) | Desktop music studio you edit by prompting; an AI assistant can drive it over MCP · [try it in the browser](https://dreamstudio-cyan.vercel.app) | Electron, React, TypeScript |
 | [**FlatSat Mission Control**](https://github.com/KittiphongDev/flatsat-desktop) | Ground-station app showing live satellite telemetry and sending commands over a 433 MHz link | Flutter, Python |
 | [**DryWise**](https://github.com/Mallain0205/ProjectEmbeded) | Smart drying rack that predicts rain on-device and moves clothes to shelter (team project, I led the system architecture) | ESP32, FreeRTOS, MQTT, Next.js |
 
