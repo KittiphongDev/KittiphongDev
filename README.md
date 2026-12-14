@@ -18,9 +18,10 @@ Open to **software developer internships**. Reach me at **kittiphong.somsaard@gm
 
 ### Tech I use
 
-[![Skills](https://gitshine.com/skills?i=go,py,ts,js,java,c,cpp,cs,react,nextjs,tailwind,html,css,flutter,electron,node,express,postgres,mongodb,docker,git,github,postman,arduino&labels=1)](https://gitshine.com/widgets)
-
-[![Most used languages](https://gitshine.com/api/top-langs/?username=KittiphongDev&layout=donut&langs_count=9&hide=cmake,batchfile,dockerfile&theme=github_dark&hide_border=true)](https://github.com/KittiphongDev?tab=repositories)
+<p>
+  <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=go,py,ts,js,java,c,cpp,cs,react,nextjs,tailwind,html,css,flutter,electron,node,express,postgres,mongodb,docker,git,github,postman,arduino&amp;labels=1&amp;perline=6" alt="Skills" height="340"></a>
+  <a href="https://github.com/KittiphongDev?tab=repositories"><img src="https://gitshine.com/api/top-langs/?username=KittiphongDev&amp;layout=donut&amp;langs_count=9&amp;hide=cmake,batchfile,dockerfile&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages" height="340"></a>
+</p>
 
 ### Highlights
 
